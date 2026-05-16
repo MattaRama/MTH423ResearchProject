@@ -1,0 +1,3 @@
+https://github.com/cvdfoundation/mnist
+
+https://www.nist.gov/itl/products-and-services/emnist-dataset

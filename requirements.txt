@@ -1,0 +1,4 @@
+mnist==0.2.2
+numpy==2.2.6
+torch
+matplotlib
