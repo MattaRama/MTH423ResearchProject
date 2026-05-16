@@ -15,10 +15,7 @@ The goal of this project is to explore the performance of basic feed-forward neu
 │   ├── analyzer.py       # Runs training with multi-epoch analysis and results logging
 │   ├── model.py          # Neural network architecture and data loading utilities
 │   ├── plotting.py       # Visualizes training loss and accuracy metrics
-│   ├── stats.py          # Basic statistical utilities
-│   ├── test.py           # Evaluation script for a single model
-│   ├── tester.py         # Hyperparameter exploration script
-│   └── train.py          # Standard training script
+│   └── tester.py         # Hyperparameter exploration script
 ├── requirements.txt      # Python dependencies
 └── data_source.txt       # Links to the dataset sources
 ```
@@ -67,37 +64,7 @@ Ensure the EMNIST dataset files are placed in the `emnist/` directory. The scrip
 - `test-images-idx3-ubyte`
 - `test-labels-idx1-ubyte`
 
-### 2. Training
-
-To run a standard training session:
-
-```bash
-python src/train.py
-```
-
-This will save the model weights to `models/model.pth`.
-
-### 3. Comprehensive Analysis
-
-To run a training session that logs detailed metrics (loss, train/test accuracy) for each epoch:
-
-```bash
-python src/analyzer.py
-```
-
-This creates a new numbered subdirectory in `models/` containing the model checkpoints and a `results.json` file.
-
-### 4. Evaluation
-
-To test a specific model:
-
-```bash
-python src/test.py [path_to_model.pth]
-```
-
-If no path is provided, it defaults to `models/model.pth`.
-
-### 5. Hyperparameter Exploration
+### 2. Hyperparameter Exploration
 
 To run multiple training sessions with different learning rates and log results for comparison:
 
@@ -105,7 +72,7 @@ To run multiple training sessions with different learning rates and log results 
 python src/tester.py
 ```
 
-### 6. Plotting Results
+### 3. Plotting Results
 
 To visualize the metrics logged by `analyzer.py` or `tester.py`:
 
